@@ -1,4 +1,4 @@
-## Hello Word! i'm Fakhri.
+## Hello Word! i'm Fakhri 👋
 ![fkhri96](img/isable.gif)
 
 
