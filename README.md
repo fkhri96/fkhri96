@@ -1,11 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=120&section=header&animation=twinkling" alt="header wave" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/fkhri96?tab=repositories">
-    <img src="img/profile-banner.svg" alt="Alhady Fakhri Algayansyah - Laravel & PHP Enthusiast | Web Developer" width="100%" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=120&section=header&animation=twinkling" alt="header wave" width="100%" align="top" /><br />
+  <a href="https://github.com/fkhri96?tab=repositories"><img src="img/profile-banner.svg" alt="Alhady Fakhri Algayansyah - Laravel & PHP Enthusiast | Web Developer" width="100%" align="top" /></a>
 </p>
 
 <p align="center">
@@ -91,7 +86,9 @@
 <details>
 <summary><b>▶ More Info</b></summary>
 
-<br />
+<p align="center">
+  <img src="img/more-info-reveal.svg" alt="GitHub Stats &amp; Activity" width="100%" />
+</p>
 
 <p align="center">
   <img width="467" src="https://github-readme-stats-six-pi-24.vercel.app/api?username=fkhri96&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=00e5ff&icon_color=06b6d4" alt="GitHub Stats" />
@@ -99,8 +96,8 @@
 </p>
 
 <p align="center">
-  <img width="340" src="profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Most Commit Language" />
-  <img width="340" src="profile-summary-card-output/nord_dark/4-productive-time.svg" alt="Productive Time" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fkhri96&theme=nord_dark" alt="Most Commit Language" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fkhri96&theme=nord_dark&utcOffset=7" alt="Productive Time" />
 </p>
 
 <p align="center">
