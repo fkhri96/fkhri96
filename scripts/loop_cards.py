@@ -15,7 +15,7 @@ CARDS = {
     "streak": f"https://streak-stats.demolab.com?user={USER}&theme=tokyonight&hide_border=true",
 }
 
-SECONDS = 8
+SECONDS = 30
 OUT = pathlib.Path("img/cards")
 MARKERS = {"stats": "rank-circle", "top-langs": "lang-name", "streak": "Current Streak"}
 
@@ -37,11 +37,10 @@ def parse_frames(body):
 
 def looping_keyframes(name, frames, duration):
     ratio = duration / SECONDS
-    if ratio >= 0.9:
+    if ratio >= 1:
         raise ValueError(f"animasi {name} lebih lama dari satu putaran")
     steps = [f"{percent * ratio:.3f}%{{{css}}}" for percent, css in frames]
-    steps.append(f"90%{{{frames[-1][1]}}}")
-    steps.append(f"97%,100%{{{frames[0][1]}}}")
+    steps.append(f"100%{{{frames[-1][1]}}}")
     return f"@keyframes {name}__{round(duration * 1000)}{{{''.join(steps)}}}"
 
 
@@ -74,8 +73,8 @@ def wrap_fade(svg):
     end = svg.rfind("</svg>")
     timing = f'dur="{SECONDS}s" repeatCount="indefinite"'
     replay = (
-        f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.92;1" {timing}/>'
-        f'<animateTransform attributeName="transform" type="translate" values="0 10;0 0;0 0" keyTimes="0;0.12;1" {timing}/>'
+        f'<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.03;1" {timing}/>'
+        f'<animateTransform attributeName="transform" type="translate" values="0 10;0 0;0 0" keyTimes="0;0.03;1" {timing}/>'
     )
     return svg[: start.end()] + "<g>" + svg[start.end() : end] + replay + "</g>" + svg[end:]
 
