@@ -91,17 +91,17 @@
 </p>
 
 <p align="center">
-  <img width="467" src="https://github-readme-stats-six-pi-24.vercel.app/api?username=fkhri96&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=00e5ff&icon_color=06b6d4" alt="GitHub Stats" />
-  <img width="300" src="https://github-readme-stats-six-pi-24.vercel.app/api/top-langs/?username=fkhri96&layout=compact&theme=tokyonight&hide_border=true&title_color=00e5ff" alt="Top Languages" />
+  <img width="467" src="img/cards/stats.svg" alt="GitHub Stats" />
+  <img width="300" src="img/cards/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fkhri96&theme=nord_dark" alt="Most Commit Language" />
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fkhri96&theme=nord_dark&utcOffset=7" alt="Productive Time" />
+  <img width="340" src="img/cards/commit-language.svg" alt="Most Commit Language" />
+  <img width="340" src="img/cards/productive-time.svg" alt="Productive Time" />
 </p>
 
 <p align="center">
-  <img width="495" src="https://streak-stats.demolab.com?user=fkhri96&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="495" src="img/cards/streak.svg" alt="GitHub Streak" />
 </p>
 
 </details>
