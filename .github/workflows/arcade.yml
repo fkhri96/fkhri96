@@ -1,9 +1,9 @@
 name: generate arcade contribution graphs
 
 on:
-  schedule:
+  schedule: # jalan otomatis tiap 24 jam
     - cron: "0 0 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # bisa dijalankan manual dari tab Actions
   push:
     branches:
       - main
@@ -20,8 +20,10 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
+          # Pilihan game: pacman, breakout, galaga, puzzle-bobble, bomberman, minesweeper
           games: "pacman,galaga"
 
+      # Hasil SVG di-push ke branch "output" supaya bisa dipakai di README
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
