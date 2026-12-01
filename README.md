@@ -1,6 +1,26 @@
 <!-- ============ HEADER (wave animasi) ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=220&section=header&text=Alhady%20Fakhri&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Laravel%20%26%20PHP%20Enthusiast%20%7C%20Web%20Developer&descAlignY=60&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=120&section=header&animation=twinkling" alt="header wave" />
+</p>
+
+<!-- ============ BANNER (klik untuk membuka repositori) ============ -->
+<p align="center">
+  <a href="https://github.com/fkhri96?tab=repositories">
+    <img src="img/profile-banner.svg" alt="Alhady Fakhri - Laravel & PHP Enthusiast | Web Developer" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  🐘 Laravel &amp; PHP Enthusiast | 💻 Web Developer | 🎯 Future Full Stack Developer
+</p>
+
+<!-- ============ BADGE SOSIAL (semua bisa diklik) ============ -->
+<p align="center">
+  <a href="https://github.com/fkhri96?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0e7490?style=flat&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@ririiahhh?_r=1&_t=ZS-98i6AFfVzmx"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://discord.com/users/1170998143651950622"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="mailto:fakhri3d891@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- ============ TYPING ANIMATION ============ -->
@@ -14,9 +34,9 @@
   <img src="https://komarev.com/ghpvc/?username=fkhri96&label=PROFILE+VISITS&color=0e7490&style=for-the-badge" alt="Profile visits" />
 </p>
 
-<!-- ============ GIF + KUCING PIXEL ============ -->
+<!-- ============ ANIMASI CODING + KUCING PIXEL ============ -->
 <p align="center">
-  <img src="img/isable.gif" alt="fkhri96" height="180" />
+  <img src="img/coding.svg" alt="Coding animation" height="180" />
   &nbsp;&nbsp;
   <img src="img/cat.svg" alt="pixel cat" height="180" />
 </p>
@@ -29,12 +49,6 @@
 - 🎯 Goal: To become a professional **Full Stack Developer**
 - 📫 Reach me on: **[Instagram](https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz) | [Email](mailto:fakhri3d891@gmail.com)**
 
-<p align="center">
-  <a href="https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@ririiahhh?_r=1&_t=ZS-98i6AFfVzmx"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://discord.com/users/1170998143651950622"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="mailto:fakhri3d891@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
 
 ---
 
