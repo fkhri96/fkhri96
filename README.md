@@ -49,7 +49,6 @@
 - 🎯 Goal: To become a professional **Full Stack Developer**
 - 📫 Reach me on: **[Instagram](https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz) | [Email](mailto:fakhri3d891@gmail.com)**
 
-
 ---
 
 ## 🛠️ Tech Stack
@@ -94,25 +93,20 @@
 
 ---
 
-<!-- ============ MORE INFO (klik untuk buka, seperti di video) ============ -->
+<!-- ============ MORE INFO ============ -->
 <details>
-<summary><b>▶ More Info</b></summary>
-
-<br />
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fkhri96&show_icons=true&theme=tokyonight&hide_border=true&title_color=00e5ff&icon_color=06b6d4" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fkhri96&layout=compact&theme=tokyonight&hide_border=true&title_color=00e5ff" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fkhri96&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fkhri96&theme=tokyo-night&hide_border=true&area=true&color=00e5ff&line=06b6d4&point=ffffff" alt="Contribution Graph" />
-</p>
-
+  <summary><b>▶ More Info</b></summary>
+  <br />
+  <p align="center">
+    <img height="200" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+    <img height="200" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
+  </p>
+  <p align="center">
+    <img height="200" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" />
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=fkhri96&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </p>
 </details>
 
 <!-- ============ FOOTER (wave animasi) ============ -->
