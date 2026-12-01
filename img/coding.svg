@@ -31,7 +31,7 @@
       <text x="56" y="52" textLength="33" fill="#f9a8d4">&lt;?php</text>
     </g>
     <g clip-path="url(#a2)">
-      <text x="56" y="70" textLength="205" fill="#6ee7b7">$dev = new Developer(<tspan fill="#fde68a">"Alhady"</tspan>);</text>
+      <text x="56" y="70" textLength="205" fill="#6ee7b7">$dev = new Developer(<tspan fill="#fde68a">"Ael"</tspan>);</text>
     </g>
     <g clip-path="url(#a3)">
       <text x="56" y="88" textLength="198" fill="#22d3ee">$dev-&gt;learn(<tspan fill="#fde68a">"Laravel"</tspan>, <tspan fill="#fde68a">"PHP"</tspan>);</text>
