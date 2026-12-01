@@ -1,8 +1,9 @@
-<!-- ============ HEADER ============ -->
+<!-- ============ HEADER (wave animasi) ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=120&section=header&animation=twinkling" alt="header wave" />
 </p>
 
+<!-- ============ BANNER (klik untuk membuka repositori) ============ -->
 <p align="center">
   <a href="https://github.com/fkhri96?tab=repositories">
     <img src="img/profile-banner.svg" alt="Alhady Fakhri - Laravel & PHP Enthusiast | Web Developer" width="100%" />
@@ -13,6 +14,7 @@
   🐘 Laravel &amp; PHP Enthusiast | 💻 Web Developer | 🎯 Future Full Stack Developer
 </p>
 
+<!-- ============ BADGE SOSIAL (semua bisa diklik) ============ -->
 <p align="center">
   <a href="https://github.com/fkhri96?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0e7490?style=flat&logo=github&logoColor=white" alt="Repositories" /></a>
   <a href="https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -21,6 +23,7 @@
   <a href="mailto:fakhri3d891@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<!-- ============ TYPING ANIMATION ============ -->
 <p align="center">
   <a href="https://github.com/fkhri96">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I%27m+Alhady+Fakhri;Laravel+%26+PHP+Enthusiast;Web+Developer;Future+Full+Stack+Developer" alt="Typing SVG" />
@@ -31,6 +34,7 @@
   <img src="https://komarev.com/ghpvc/?username=fkhri96&label=PROFILE+VISITS&color=0e7490&style=for-the-badge" alt="Profile visits" />
 </p>
 
+<!-- ============ ANIMASI CODING + KUCING PIXEL ============ -->
 <p align="center">
   <img src="img/coding.svg" alt="Coding animation" height="180" />
   &nbsp;&nbsp;
@@ -44,6 +48,7 @@
 - 💻 Love working with **HTML, CSS, JavaScript, Bootstrap**
 - 🎯 Goal: To become a professional **Full Stack Developer**
 - 📫 Reach me on: **[Instagram](https://www.instagram.com/ryalwaysv2?igsh=aGwxbzExZnN4cWIz) | [Email](mailto:fakhri3d891@gmail.com)**
+
 
 ---
 
@@ -89,28 +94,28 @@
 
 ---
 
+<!-- ============ MORE INFO (klik untuk buka, seperti di video) ============ -->
 <details>
 <summary><b>▶ More Info</b></summary>
 
 <br />
 
 <p align="center">
-  <img height="170" src="profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub Stats" />
-  <img height="170" src="profile-summary-card-output/nord_dark/1-repos-per-language.svg" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img height="170" src="profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Most Commit Language" />
-  <img height="170" src="profile-summary-card-output/nord_dark/4-productive-time.svg" alt="Productive Time" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fkhri96&show_icons=true&theme=tokyonight&hide_border=true&title_color=00e5ff&icon_color=06b6d4" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fkhri96&layout=compact&theme=tokyonight&hide_border=true&title_color=00e5ff" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=fkhri96&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fkhri96&theme=tokyo-night&hide_border=true&area=true&color=00e5ff&line=06b6d4&point=ffffff" alt="Contribution Graph" />
+</p>
+
 </details>
 
-<!-- ============ FOOTER ============ -->
+<!-- ============ FOOTER (wave animasi) ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0e7490,100:06b6d4&height=120&section=footer" alt="footer" />
 </p>
