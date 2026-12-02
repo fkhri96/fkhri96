@@ -81,18 +81,8 @@ def make_once(svg):
     return result.strip(), stopped_css + stopped_smil
 
 
-def rewrap_local():
-    for path in sorted(OUT.glob("*.svg")):
-        once, _ = make_once(path.read_text(encoding="utf-8"))
-        path.write_text(once, encoding="utf-8")
-        print("OK   ", path.stem, "diatur sekali jalan")
-
-
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    if "--offline" in sys.argv:
-        rewrap_local()
-        return
     failed = []
     for name, url in CARDS.items():
         try:

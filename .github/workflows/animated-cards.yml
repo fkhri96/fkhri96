@@ -7,9 +7,8 @@ on:
   push:
     branches:
       - main
-    paths:
-      - scripts/loop_cards.py
-      - .github/workflows/animated-cards.yml
+    paths-ignore:
+      - "img/cards/**"
 
 permissions:
   contents: write
