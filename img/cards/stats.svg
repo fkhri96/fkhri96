@@ -6,7 +6,7 @@
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
-      >
+      ><g id="replay-loop" class="p0"><animate attributeName="class" calcMode="discrete" values="p0;p1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.9;0.96;1" dur="8s" repeatCount="indefinite"/>
         <title id="titleId">Ael's GitHub Stats, Rank: C</title>
         <desc id="descId">Total Stars Earned: 11, Total Commits  : 105, Total PRs: 0, Total Issues: 1, Contributed to (last year): 0</desc>
         <style>
@@ -14,6 +14,14 @@
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #00e5ff;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }.p0 .header{
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #00e5ff;
+            animation: fadeInAnimation_0 0.8s ease-in-out forwards;
+          }.p1 .header{
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #00e5ff;
+            animation: fadeInAnimation_1 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
             /* Selector detects Firefox */
@@ -30,10 +38,22 @@
     .stagger {
       opacity: 0;
       animation: fadeInAnimation 0.3s ease-in-out forwards;
+    }.p0 .stagger{
+      opacity: 0;
+      animation: fadeInAnimation_0 0.3s ease-in-out forwards;
+    }.p1 .stagger{
+      opacity: 0;
+      animation: fadeInAnimation_1 0.3s ease-in-out forwards;
     }
     .rank-text {
       font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
+    }.p0 .rank-text{
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae;
+      animation: scaleInAnimation_0 0.3s ease-in-out forwards;
+    }.p1 .rank-text{
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae;
+      animation: scaleInAnimation_1 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
       font-size: 14px;
@@ -65,9 +85,43 @@
       transform-origin: -10px 8px;
       transform: rotate(-90deg);
       animation: rankAnimation 1s forwards ease-in-out;
+    }.p0 .rank-circle{
+      stroke: #00e5ff;
+      stroke-dasharray: 250;
+      fill: none;
+      stroke-width: 6;
+      stroke-linecap: round;
+      opacity: 0.8;
+      transform-origin: -10px 8px;
+      transform: rotate(-90deg);
+      animation: rankAnimation_0 1s forwards ease-in-out;
+    }.p1 .rank-circle{
+      stroke: #00e5ff;
+      stroke-dasharray: 250;
+      fill: none;
+      stroke-width: 6;
+      stroke-linecap: round;
+      opacity: 0.8;
+      transform-origin: -10px 8px;
+      transform: rotate(-90deg);
+      animation: rankAnimation_1 1s forwards ease-in-out;
     }
     
     @keyframes rankAnimation {
+      from {
+        stroke-dashoffset: 251.32741228718345;
+      }
+      to {
+        stroke-dashoffset: 229.21660443900308;
+      }
+    }@keyframes rankAnimation_0{
+      from {
+        stroke-dashoffset: 251.32741228718345;
+      }
+      to {
+        stroke-dashoffset: 229.21660443900308;
+      }
+    }@keyframes rankAnimation_1{
       from {
         stroke-dashoffset: 251.32741228718345;
       }
@@ -89,6 +143,20 @@
         }
       }
       @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }@keyframes fadeInAnimation_0{
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }@keyframes fadeInAnimation_1{
         from {
           opacity: 0;
         }
@@ -227,4 +295,4 @@
     </svg>
   
         </g>
-      </svg>
+      </g></svg>
