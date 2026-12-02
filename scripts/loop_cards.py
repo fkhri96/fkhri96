@@ -15,78 +15,32 @@ CARDS = {
     "streak": f"https://streak-stats.demolab.com?user={USER}&theme=tokyonight&hide_border=true",
 }
 
-SECONDS = 30
 OUT = pathlib.Path("img/cards")
 MARKERS = {"stats": "rank-circle", "top-langs": "lang-name", "streak": "Current Streak"}
 
-KEYFRAMES = re.compile(r"@keyframes\s+([\w-]+)\s*\{((?:[^{}]*\{[^{}]*\})*)\s*\}")
-FRAME = re.compile(r"([^{}]+)\{([^{}]*)\}")
-
-
-def parse_frames(body):
-    frames = []
-    for selectors, declarations in FRAME.findall(body):
-        for selector in selectors.split(","):
-            selector = selector.strip()
-            percent = {"from": 0.0, "to": 100.0}.get(selector)
-            if percent is None:
-                percent = float(selector.rstrip("%"))
-            frames.append((percent, declarations.strip()))
-    return sorted(frames, key=lambda frame: frame[0])
-
-
-def looping_keyframes(name, frames, duration):
-    ratio = duration / SECONDS
-    if ratio >= 1:
-        raise ValueError(f"animasi {name} lebih lama dari satu putaran")
-    steps = [f"{percent * ratio:.3f}%{{{css}}}" for percent, css in frames]
-    steps.append(f"100%{{{frames[-1][1]}}}")
-    return f"@keyframes {name}__{round(duration * 1000)}{{{''.join(steps)}}}"
-
-
-def loop_css(svg):
-    svg = svg.replace("calc(100%-100px)", "100%")
-    keyframes = {name: parse_frames(body) for name, body in KEYFRAMES.findall(svg)}
-    if not keyframes:
-        return svg, 0
-    created = {}
-    names = "|".join(sorted(map(re.escape, keyframes), key=len, reverse=True))
-    usage = re.compile(rf"(animation\s*:\s*)({names})\s+(\d*\.?\d+)(ms|s)\b")
-
-    def replace(match):
-        prefix, name, number, unit = match.groups()
-        duration = float(number) / (1000 if unit == "ms" else 1)
-        key = f"{name}__{round(duration * 1000)}"
-        created[key] = looping_keyframes(name, keyframes[name], duration)
-        return f"{prefix}{key} {SECONDS}s infinite"
-
-    svg, count = usage.subn(replace, svg)
-    if count:
-        style = f"<style>{''.join(created.values())}</style>"
-        last = svg.rfind("</svg>")
-        svg = svg[:last] + style + svg[last:]
-    return svg, count
+LOOPING = re.compile(r'(animation(?:-iteration-count)?\s*:[^;{}"]*?)\binfinite\b')
 
 
 def wrap_fade(svg):
     start = re.search(r"<svg\b[^>]*>", svg)
     end = svg.rfind("</svg>")
-    timing = f'dur="{SECONDS}s" repeatCount="indefinite"'
-    replay = (
-        f'<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.03;1" {timing}/>'
-        f'<animateTransform attributeName="transform" type="translate" values="0 10;0 0;0 0" keyTimes="0;0.03;1" {timing}/>'
+    timing = 'dur="0.8s" begin="0s" repeatCount="1" fill="freeze"'
+    reveal = (
+        f'<animate attributeName="opacity" values="0;1" {timing}/>'
+        f'<animateTransform attributeName="transform" type="translate" values="0 10;0 0" {timing}/>'
     )
-    return svg[: start.end()] + "<g>" + svg[start.end() : end] + replay + "</g>" + svg[end:]
+    return svg[: start.end()] + "<g>" + svg[start.end() : end] + reveal + "</g>" + svg[end:]
 
 
-def make_loop(svg):
+def make_once(svg):
     if "<svg" not in svg or "</svg>" not in svg:
         raise ValueError("bukan SVG")
-    result, count = loop_css(svg)
-    if not count:
-        result = wrap_fade(svg)
+    result = svg.replace("calc(100%-100px)", "100%")
+    result, stopped = LOOPING.subn(r"\g<1>1", result)
+    if "@keyframes" not in result and "<animate" not in result:
+        result = wrap_fade(result)
     xml.dom.minidom.parseString(result.strip().encode("utf-8"))
-    return result.strip(), count
+    return result.strip(), stopped
 
 
 def main():
@@ -99,9 +53,9 @@ def main():
                 svg = response.read().decode("utf-8")
             if "Something went wrong" in svg or MARKERS.get(name, "") not in svg:
                 raise ValueError("layanan mengirim kartu error")
-            looped, count = make_loop(svg)
-            (OUT / f"{name}.svg").write_text(looped, encoding="utf-8")
-            print("OK   ", name, f"{count} animasi diulang" if count else "pakai efek muncul berulang")
+            once, stopped = make_once(svg)
+            (OUT / f"{name}.svg").write_text(once, encoding="utf-8")
+            print("OK   ", name, f"{stopped} loop dihentikan" if stopped else "animasi sekali jalan")
         except Exception as error:
             print("GAGAL", name, error)
             failed.append(name)
