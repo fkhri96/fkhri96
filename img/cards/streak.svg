@@ -1,5 +1,27 @@
 <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'
-                style='isolation: isolate' viewBox='0 0 495 195' width='495px' height='195px' direction='ltr'>
+                style='isolation: isolate' viewBox='0 0 495 195' width='495px' height='195px' direction='ltr'><g id="u-anim"><style id="u-anim-style">
+  #u-anim, #u-anim * { transition: none !important; }
+  #u-anim * {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    animation-fill-mode: both !important;
+  }
+  #u-anim {
+    animation: uRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+  }
+  #u-anim text {
+    animation: uFade 0.6s ease-out 0.3s both !important;
+  }
+  @keyframes uRise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes uFade { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    #u-anim, #u-anim text { animation: none !important; }
+  }
+</style>
         <style>
             @keyframes currstreak {
                 0% { font-size: 3px; opacity: 0.2; }
@@ -33,7 +55,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#70A5FD' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
-                        106
+                        110
                     </text>
                 </g>
 
@@ -62,7 +84,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#38BDAE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
-                        Dec 1 - Dec 3
+                        Dec 1 - Dec 4
                     </text>
                 </g>
 
@@ -79,7 +101,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#BF91F3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
-                        3
+                        4
                     </text>
                 </g>
 
@@ -108,4 +130,4 @@
             </g>
             
         </g>
-    </svg>
+    </g></svg>
