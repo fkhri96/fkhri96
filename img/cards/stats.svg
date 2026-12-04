@@ -30,7 +30,7 @@
   }
 </style>
         <title id="titleId">Ael's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 119, Total PRs: 4, Total PRs Merged: 4, Merged PRs Percentage: 100.00, Total PRs Reviewed: 0, Total Issues: 2, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 121, Total PRs: 6, Total PRs Merged: 5, Merged PRs Percentage: 83.33, Total PRs Reviewed: 0, Total Issues: 3, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -94,7 +94,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 223.78657256216914;
+        stroke-dashoffset: 221.56585849050657;
       }
     }
   
@@ -204,7 +204,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >119</text>
+      >121</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -219,7 +219,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >4</text>
+      >6</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -234,7 +234,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >4</text>
+      >5</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -249,7 +249,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >100.00 %</text>
+      >83.33 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -279,7 +279,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >2</text>
+      >3</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
