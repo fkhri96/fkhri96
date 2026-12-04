@@ -30,7 +30,7 @@
   }
 </style>
         <title id="titleId">Ael's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 117, Total PRs: 3, Total PRs Merged: 3, Merged PRs Percentage: 100.00, Total PRs Reviewed: 0, Total Issues: 2, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 119, Total PRs: 4, Total PRs Merged: 4, Merged PRs Percentage: 100.00, Total PRs Reviewed: 0, Total Issues: 2, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -94,7 +94,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 224.66986818162164;
+        stroke-dashoffset: 223.78657256216914;
       }
     }
   
@@ -204,7 +204,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >117</text>
+      >119</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -219,7 +219,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >3</text>
+      >4</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -234,7 +234,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >3</text>
+      >4</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
