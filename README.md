@@ -23,7 +23,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fkhri96&label=PROFILE+VISITS&color=0e7490&style=for-the-badge" alt="Profile visits" />
-  <img src="https://img.shields.io/github/followers/fkhri96?label=Followers&style=for-the-badge&logo=github&color=0e7490&labelColor=111827" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffkhri96&query=%24.followers&label=Followers&style=for-the-badge&logo=github&color=0e7490&labelColor=111827&cacheSeconds=600" alt="GitHub followers" />
 </p>
 
 <p align="center">
