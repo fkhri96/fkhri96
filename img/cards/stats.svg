@@ -29,8 +29,8 @@
     #u-anim, #u-anim text { animation: none !important; }
   }
 </style>
-        <title id="titleId">Ael's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 121, Total PRs: 6, Total PRs Merged: 5, Merged PRs Percentage: 83.33, Total PRs Reviewed: 0, Total Issues: 3, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
+        <title id="titleId">Ael's GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 129, Total PRs: 10, Total PRs Merged: 9, Merged PRs Percentage: 90.00, Total PRs Reviewed: 1, Total Issues: 3, Total Discussions Started: 0, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -94,7 +94,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 221.56585849050657;
+        stroke-dashoffset: 210.75716795326488;
       }
     }
   
@@ -170,7 +170,7 @@
         <g class="rank-text">
           
         <text x="0" y="1" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
@@ -204,7 +204,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >121</text>
+      >129</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -219,7 +219,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >6</text>
+      >10</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -234,7 +234,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >5</text>
+      >9</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -249,7 +249,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >83.33 %</text>
+      >90.00 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -264,7 +264,7 @@
         x="219.01"
         y="12.5"
         data-testid="reviews"
-      >0</text>
+      >1</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
