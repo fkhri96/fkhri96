@@ -7,7 +7,6 @@ USER = "fkhri96"
 STATS = "https://github-readme-stats-six-pi-24.vercel.app/api"
 SUMMARY = "https://github-profile-summary-cards.vercel.app/api/cards"
 
-# Info tambahan di kartu stats: review, diskusi, PR yang di-merge
 STATS_EXTRA = "reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage"
 
 CARDS = {
@@ -36,13 +35,6 @@ MARKERS = {
     "streak": "Current Streak",
 }
 
-# ---------------------------------------------------------------------------
-# Animasi seragam untuk SEMUA kartu:
-#   1. Semua animasi bawaan tiap layanan dibuat selesai seketika (durasi 0),
-#      jadi elemen langsung ada di posisi/keadaan akhirnya.
-#   2. Lalu satu animasi yang sama dipasang di semua kartu:
-#      kartu naik + fade-in, disusul teks fade-in. Jalan sekali saja.
-# ---------------------------------------------------------------------------
 UNIFIED_STYLE = """<style id="u-anim-style">
   #u-anim, #u-anim * { transition: none !important; }
   #u-anim * {
