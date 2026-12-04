@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  🐘 Laravel &amp; PHP Enthusiast | 💻 Web Developer | 🎯 Future Full Stack Developer
+  🐘 Laravel &amp; PHP Enthusiast | 💻 Web Developer | 🎯 Future Full Stack Developer.
 </p>
 
 <p align="center">
