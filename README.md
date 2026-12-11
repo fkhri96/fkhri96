@@ -115,7 +115,7 @@
 ---
 
 <details>
-<summary><b>▶ More Info</b></summary>
+<summary><b>▶ More Info.</b></summary>
 
 <p align="center">
   <img src="img/more-info-reveal.svg" alt="GitHub Stats &amp; Activity" width="100%" />
